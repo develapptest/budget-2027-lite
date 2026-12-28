@@ -365,16 +365,16 @@
 
 <div class="wrap">
   <div class="download-box" id="download">
-    <a class="btn-download" href="https://github.com/develapptest/budget-2027-lite/releases/download/v1.0.0/2027-fixed-cost-calculator-lite.xlsx" download>
+    <a class="btn-download" href="https://github.com/develapptest/budget-2027-lite/releases/download/v1.0.1/2027-fixed-cost-calculator-lite.xlsx" download>
       2027 고정비 절약 계산기 Lite 다운로드
-      <small>엑셀 파일(.xlsx) 바로 받기 | v1.0.0 | 약 16KB</small>
+      <small>엑셀 파일(.xlsx) 바로 받기 | v1.0.1 | 약 17KB</small>
     </a>
     <p class="download-meta">
       저장되는 파일명 <code>2027-fixed-cost-calculator-lite.xlsx</code><br />
       GitHub 공개 릴리스에서 바로 내려받아요. 회원가입이나 설치가 필요 없어요.
     </p>
     <p class="download-alt">
-      버튼이 안 열리면 <a href="https://github.com/develapptest/budget-2027-lite/releases/tag/v1.0.0">GitHub 릴리스 페이지</a>에서 파일을 눌러 받아 주세요.
+      버튼이 안 열리면 <a href="https://github.com/develapptest/budget-2027-lite/releases/tag/v1.0.1">GitHub 릴리스 페이지</a>에서 파일을 눌러 받아 주세요.
     </p>
   </div>
 </div>
@@ -460,7 +460,7 @@
         <li><b>Google Sheets</b>: Google Drive에 파일을 올리고 열어서 [파일] → [Google 스프레드시트로 저장]을 누르면 시트 버전이 하나 더 생겨요. 드롭다운과 수식이 그대로 작동해요.</li>
         <li><b>Numbers</b>: Numbers에서 파일을 열어 시트를 선택해 불러올 수 있어요. 휴대폰에서는 Google Sheets 앱으로 열람 위주로 쓰고, 입력과 확인은 PC에서 하는 편이 편해요.</li>
       </ol>
-      <p class="muted" style="margin-top:12px;">Excel 2016 이상에서 열 수 있어요. 매크로(VBA) 없음, 공용 함수만 사용, 외부 연결과 개인정보 수집이 없어요.</p>
+      <p class="muted" style="margin-top:12px;">Excel 2016 이상에서 열 수 있어요. 매크로(VBA) 없음, 공용 함수만 사용, 외부 데이터 연결과 개인정보 수집이 없어요. 수식 칸은 비밀번호 없는 시트 보호로 잠겨 있어요.</p>
     </section>
 
     <section>
@@ -487,31 +487,34 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td>고정비 입력</td><td>20줄</td><td>20줄 (풀버전 4번째 탭)</td></tr>
-            <tr><td>월간, 연간, 분기 환산</td><td>자동</td><td>자동</td></tr>
-            <tr><td>분류별 합계 (차량 등)</td><td>자동</td><td>자동</td></tr>
-            <tr><td>절감 가능액 요약</td><td>자동</td><td>자동</td></tr>
-            <tr><td>수입지출 내역</td><td>없음</td><td>1,000건, 구분(수입/지출/저축), 카테고리 14종, 결제수단, 메모</td></tr>
+            <tr><td>고정비 입력</td><td>20줄</td><td>20줄 (풀버전 구독고정비 탭)</td></tr>
+            <tr><td>결제주기 환산</td><td>월간, 연간, 분기 자동</td><td>월간, 연간 자동 (구독고정비 탭)</td></tr>
+            <tr><td>절감 가능액 요약</td><td>자동</td><td>구독고정비 연간 총액과 월 평균, 상태별 색상</td></tr>
+            <tr><td>수입지출 내역</td><td>없음</td><td>1,000건, 구분(수입/지출/저축), 카테고리 14종 + 여유 10칸, 결제수단 7종, 메모</td></tr>
             <tr><td>대시보드 KPI</td><td>없음</td><td>8개: 연간 총수입, 연간 총지출, 순저축액, 저축률, 선택 월 수입, 선택 월 지출, 선택 월 순저축, 예산 소진율</td></tr>
-            <tr><td>카테고리별 지출 집계</td><td>없음</td><td>10개 카테고리 지출액과 비중, 막대 차트, 도넛 차트</td></tr>
+            <tr><td>카테고리별 지출 집계</td><td>없음</td><td>기본 10개 + 여유 10칸 지출액과 비중, 막대와 도넛 차트</td></tr>
+            <tr><td>결제수단별 지출</td><td>없음</td><td>7종(신용카드, 체크카드, 현금, 계좌이체, 자동이체, 간편결제, 기타) 금액과 비중</td></tr>
             <tr><td>저축 목표</td><td>없음</td><td>10개 목표, 달성률, 남은 금액, 진행 표시</td></tr>
-            <tr><td>사용 가이드</td><td>시작하기 1쪽</td><td>5탭 사용 가이드 (Google Sheets 업로드 3단계, Excel 5단계)</td></tr>
-            <tr><td>업데이트</td><td>없음 (v1.0 고정)</td><td>평생 무료 업데이트</td></tr>
-            <tr><td>언어</td><td>국문</td><td>국문, 영문 세트 옵션 +3,000원</td></tr>
+            <tr><td>예산 관리</td><td>없음</td><td>카테고리별 월 예산, 남은 예산, 소진율, 80% 주의와 100% 초과 경고</td></tr>
+            <tr><td>순자산 관리</td><td>없음</td><td>자산 6종 + 부채 5종, 12개월 자산과 부채, 순자산, 전월 대비 증감, 추이 차트</td></tr>
+            <tr><td>월별 추이</td><td>없음</td><td>1월~12월 수입, 지출, 저축, 순저축, 저축률 표와 막대 차트</td></tr>
+            <tr><td>사용 가이드</td><td>시작하기 1쪽</td><td>화면 8탭 + 숨김 1개, 수식 2,397개, 컬러 10쪽 PDF 가이드</td></tr>
+            <tr><td>업데이트</td><td>없음 (v1.0.1 고정)</td><td>평생 무료 업데이트</td></tr>
+            <tr><td>언어</td><td>국문</td><td>국문 (영문 세트는 별도 문의)</td></tr>
           </tbody>
         </table>
       </div>
       <div class="callout">
         <strong>크몽 등록 전 안내</strong><br />
-        유료 풀버전 2027 올인원 가계부 대시보드(정가 14,900원, 런칭 특가 9,900원)는 지금 크몽 등록을 준비하고 있어요. 판매가 열리면 이 페이지와 체크노트 블로그에서 구매 링크를 안내드릴게요. 등록 전에는 결제를 요청하지 않아요. 풀버전은 5탭 자동 대시보드, 수식 2,080개, 저축 목표 10개, 차트 2개로 구성돼 있어요.
+        유료 풀버전 2027 올인원 가계부 대시보드(정가 14,900원, 런칭 특가 9,900원)는 지금 크몽 등록을 준비하고 있어요. 판매가 열리면 이 페이지와 체크노트 블로그에서 구매 링크를 안내드릴게요. 등록 전에는 결제를 요청하지 않아요. 풀버전은 화면 8탭과 숨김 시트 1개, 수식 2,397개, 순자산 관리, 예산 관리, 월별 추이, 결제수단 7종, 10쪽 컬러 PDF 가이드로 구성돼 있어요.
       </div>
     </section>
 
     <section>
       <h2>안전 안내와 라이선스</h2>
       <ul class="notes">
-        <li><strong>매크로(VBA) 없음</strong>: 매크로가 들어 있지 않고 IF, IFERROR, SUM, SUMIFS, ROUND 같은 공용 함수만 사용해요.</li>
-        <li><strong>외부 연결 없음</strong>: 다른 파일이나 웹사이트로 연결되는 외부 링크와 개인정보 수집 기능이 없어요.</li>
+        <li><strong>매크로(VBA) 없음</strong>: 매크로가 들어 있지 않고 IF, IFERROR, ROUND, SUM, SUMPRODUCT, TRIM, SUBSTITUTE 같은 공용 함수만 사용해요.</li>
+        <li><strong>외부 데이터 연결 없음</strong>: 다른 파일을 참조하거나 개인정보를 수집하지 않아요. 결제나 광고 추적 링크 없음 (스마트체크노트 블로그 안내 링크 1개 포함).</li>
         <li><strong>개인 사용 무료</strong>: 집 안에서 쓰는 건 자유롭게 고쳐도 돼요. 파일을 그대로 팔거나 재배포하는 일은 안 돼요.</li>
         <li><strong>문의와 오류 제보</strong>: 체크노트 블로그 댓글로 남겨 주세요. 받아서 써 보시고 추가하고 싶은 기능이 있으면 다음 버전에 반영할게요.</li>
       </ul>
@@ -531,7 +534,7 @@
 <footer>
   <div class="wrap">
     <p>© 2026 체크노트 smartchecknote. 본 파일은 체크노트가 직접 제작한 무료 템플릿입니다.</p>
-    <p>이 페이지는 2027 고정비 절약 계산기 Lite v1.0.0 무료 다운로드 안내 페이지예요.</p>
+    <p>이 페이지는 2027 고정비 절약 계산기 Lite v1.0.1 무료 다운로드 안내 페이지예요.</p>
   </div>
 </footer>
 

@@ -3,7 +3,7 @@
 1년에 새는 고정비를 찾아 절감액까지 보여 주는 무료 엑셀 계산기입니다.
 
 - 무료 다운로드 안내 페이지: https://develapptest.github.io/budget-2027-lite/
-- GitHub 릴리스 v1.0.0: https://github.com/develapptest/budget-2027-lite/releases/tag/v1.0.0
+- GitHub 릴리스 v1.0.1: https://github.com/develapptest/budget-2027-lite/releases/tag/v1.0.1
 - 내려받는 파일: `2027-fixed-cost-calculator-lite.xlsx` (표시 이름: `2027 고정비 절약 계산기 Lite.xlsx`)
 
 ## 파일 구성
@@ -20,7 +20,9 @@
 
 ## 기술 정보
 
-- 매크로(VBA) 없음, 공용 함수만 사용(IF, ROUND, SUM, SUMIFS), 외부 연결 없음
+- 매크로(VBA) 없음, 공용 함수만 사용(IF, IFERROR, ROUND, SUM, SUMPRODUCT, TRIM, SUBSTITUTE), 외부 데이터 연결 없음
+- 비밀번호 없는 시트 보호: 노란 입력 칸(B13:F32, I13:I32)만 잠금 해제, 수식과 KPI는 잠금
+- 금액은 0~10억 원 정수만 입력하도록 검증, 텍스트 금액은 IFERROR로 합계에 전파되지 않음
 - Excel 2016 이상, Google Sheets, Numbers에서 열 수 있음
 - 라이선스: 개인 사용 무료, 재배포와 판매 금지
 
