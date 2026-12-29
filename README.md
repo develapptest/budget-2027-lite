@@ -1,10 +1,13 @@
-# 2027 고정비 절약 계산기 Lite
+# 2027 고정비 절약 계산기 Lite v1.0.3-pw
 
 1년에 새는 고정비를 찾아 절감액까지 보여 주는 무료 엑셀 계산기입니다.
 
-- 무료 다운로드 안내 페이지: https://develapptest.github.io/budget-2027-lite/
-- GitHub 릴리스 v1.0.1: https://github.com/develapptest/budget-2027-lite/releases/tag/v1.0.1
-- 내려받는 파일: `2027-fixed-cost-calculator-lite.xlsx` (표시 이름: `2027 고정비 절약 계산기 Lite.xlsx`)
+- 안내 페이지: https://develapptest.github.io/budget-2027-lite/
+- GitHub 릴리스 v1.0.3-pw: https://github.com/develapptest/budget-2027-lite/releases/tag/v1.0.3-pw
+- 내려받는 파일: `2027-fixed-cost-calculator-lite-v1.0.3-pw.xlsx` (22,528바이트, SHA-256 `69fdcc91e01ae764b5a013662adced97494e00bcc2badb9d9f8c928aa08bc620`)
+- 이 파일은 **열기 암호본**입니다. PC Excel에서 열 때 열기 암호를 입력해야 열립니다.
+- 열기 암호는 체크노트 블로그 19일차 글에 비밀댓글(또는 공개 댓글) 1줄을 남겨 주시면 비밀 답글로 안내해 드립니다. 선착순 20명 한정, 12월 31일 23시 59분까지입니다.
+- 체크노트 블로그: https://blog.naver.com/smartchecknote
 
 ## 파일 구성
 
@@ -20,10 +23,11 @@
 
 ## 기술 정보
 
-- 매크로(VBA) 없음, 공용 함수만 사용(IF, IFERROR, ROUND, SUM, SUMPRODUCT, TRIM, SUBSTITUTE), 외부 데이터 연결 없음
-- 비밀번호 없는 시트 보호: 노란 입력 칸(B13:F32, I13:I32)만 잠금 해제, 수식과 KPI는 잠금
+- 표준 Office AES-256 열기 암호 적용 (매크로(VBA) 없음)
+- 공용 함수만 사용(IF, IFERROR, ROUND, SUM, SUMPRODUCT, TRIM, SUBSTITUTE), 외부 데이터 연결 없음
+- 시트 보호: 노란 입력 칸(B13:F32, I13:I32)만 잠금 해제, 수식과 KPI는 잠금 (시트 보호 해제 암호는 따로 없음)
 - 금액은 0~10억 원 정수만 입력하도록 검증, 텍스트 금액은 IFERROR로 합계에 전파되지 않음
-- Excel 2016 이상, Google Sheets, Numbers에서 열 수 있음
+- 사용 환경: PC Excel에서 열기 암호 입력 후 사용. Google Sheets는 PC에서 암호를 푼 사본을 만든 뒤 업로드가 필요. Numbers는 암호 해제본 불러오기 기준
 - 라이선스: 개인 사용 무료, 재배포와 판매 금지
 
 ## 문의
