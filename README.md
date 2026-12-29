@@ -6,7 +6,7 @@
 - GitHub 릴리스 v1.0.3-pw: https://github.com/develapptest/budget-2027-lite/releases/tag/v1.0.3-pw
 - 내려받는 파일: `2027-fixed-cost-calculator-lite-v1.0.3-pw.xlsx` (22,528바이트, SHA-256 `69fdcc91e01ae764b5a013662adced97494e00bcc2badb9d9f8c928aa08bc620`)
 - 이 파일은 **열기 암호본**입니다. PC Excel에서 열 때 열기 암호를 입력해야 열립니다.
-- 열기 암호는 체크노트 블로그 19일차 글에 비밀댓글(또는 공개 댓글) 1줄을 남겨 주시면 비밀 답글로 안내해 드립니다. 선착순 20명 한정, 12월 31일 23시 59분까지입니다.
+- 열기 암호는 체크노트 블로그 19일차 글에 공개 댓글 1줄을 남겨 주시면 비밀 답글(자물쇠)로 본인에게만 안내해 드립니다. 선착순 20명 한정, 12월 31일 23시 59분까지입니다.
 - 체크노트 블로그: https://blog.naver.com/smartchecknote
 
 ## 파일 구성
